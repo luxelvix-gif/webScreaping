@@ -1,0 +1,6 @@
+com\webScraping\WebScrapingDinamico_Service\DTO\ProductoDTO.class
+com\webScraping\WebScrapingDinamico_Service\RestController\ScrapeRestController.class
+com\webScraping\WebScrapingDinamico_Service\Service\ScrapeService$CurrencyByCountry.class
+com\webScraping\WebScrapingDinamico_Service\DTO\ScrapeResponseDTO.class
+com\webScraping\WebScrapingDinamico_Service\WebScrapingDinamicoServiceApplication.class
+com\webScraping\WebScrapingDinamico_Service\Service\ScrapeService.class
